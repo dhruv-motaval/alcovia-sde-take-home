@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.pytest_tmp/
+.venv/
+actions_log.jsonl
+DECISIONS.md
